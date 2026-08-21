@@ -1,5 +1,6 @@
 "use client";
 import React, { useState, useEffect } from "react";
+import Link from "next/link";
 import "../globals.css";
 import { FaInstagram, FaFacebookF, FaGithub, FaLinkedin } from "react-icons/fa6";
 
@@ -39,14 +40,14 @@ function Navbar() {
           {/* Desktop Navigation */}
           <ul className="hidden lg:flex items-center gap-8">
             {link.map((item, index) => (
-              <a key={item.name} href={item.url}>
+              <Link key={item.name} href={item.url}>
                 <li className="group relative">
                   <span className="text-gray-800 dark:text-white/80 hover:text-gray-600 dark:hover:text-white cursor-pointer transition-all duration-300 font-medium tracking-wide">
                     {item.name}
                   </span>
                   <div className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gray-800 dark:bg-white group-hover:w-full transition-all duration-300"></div>
                 </li>
-              </a>
+              </Link>
             ))}
           </ul>
 
@@ -74,9 +75,9 @@ function Navbar() {
 
           {/* Logo - Always centered */}
           <div className="absolute top-0 left-0 w-full h-full flex items-center justify-center pointer-events-none">
-            <a href="/" className="font-bold uppercase text-2xl text-gray-900 dark:text-white tracking-wider pointer-events-auto cursor-pointer hover:scale-105 transition-transform duration-300 hover:text-gray-700 dark:hover:text-gray-300">
+            <Link href="/" className="font-bold uppercase text-2xl text-gray-900 dark:text-white tracking-wider pointer-events-auto cursor-pointer hover:scale-105 transition-transform duration-300 hover:text-gray-700 dark:hover:text-gray-300">
               Sebascript
-            </a>
+            </Link>
           </div>
 
           {/* Desktop Social Icons */}
@@ -87,7 +88,7 @@ function Navbar() {
               { Icon: FaGithub, href: "https://github.com/FranklinChang08" },
             ].map(({ Icon, href }, index) => (
               <li key={index}>
-                <a
+                <Link
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -97,7 +98,7 @@ function Navbar() {
                     size={20}
                     className="text-gray-700 dark:text-white/80 hover:text-gray-900 dark:hover:text-white transition-colors duration-300"
                   />
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
@@ -127,7 +128,7 @@ function Navbar() {
         <div className="p-6">
           <ul className="space-y-4">
             {link.map((item, index) => (
-              <a key={item.name} href={item.url}>
+              <Link key={item.name} href={item.url}>
                 <li
                   className={`transform transition-all duration-500 delay-${index * 100
                     }`}
@@ -146,7 +147,7 @@ function Navbar() {
                     <div className="w-0 h-0.5 bg-gray-800 dark:bg-white group-hover:w-full transition-all duration-300 mt-1"></div>
                   </span>
                 </li>
-              </a>
+              </Link>
             ))}
           </ul>
 
@@ -172,7 +173,7 @@ function Navbar() {
                     opacity: isMenuOpen ? 1 : 0,
                   }}
                 >
-                  <a
+                  <Link
                     href={href}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -182,7 +183,7 @@ function Navbar() {
                       className="text-gray-700 dark:text-white/80 hover:text-gray-900 dark:hover:text-white transition-colors duration-300"
                       size={22}
                     />
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

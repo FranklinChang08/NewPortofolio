@@ -1,5 +1,6 @@
 import React from "react";
 import "../globals.css";
+import Link from "next/link";
 
 import {
   FaInstagram,
@@ -40,11 +41,11 @@ export default function Footer() {
           {/* Brand */}
           <div className="max-w-xl text-center lg:text-left">
             <FadeIn>
-              <a
+              <Link
                 href="/"
                 className="inline-block font-montserrat text-2xl font-bold uppercase tracking-wider transition-colors duration-300 hover:text-primary">
                 Sebascript
-              </a>
+              </Link>
             </FadeIn>
 
             <FadeIn>
@@ -68,11 +69,11 @@ export default function Footer() {
               <ul className="flex flex-wrap justify-center gap-x-6 gap-y-3 lg:justify-end">
                 {navLinks.map((link) => (
                   <li key={link.name}>
-                    <a
+                    <Link
                       href={link.href}
                       className=" relative text-sm font-medium text-zinc-700 transition-colors duration-300 hover:text-primary dark:text-zinc-300 dark:hover:text-primary">
                       {link.name}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -101,13 +102,13 @@ export default function Footer() {
             </div>
 
             {/* Email */}
-            <a
+            <Link
               href="mailto:franklinchang0129@gmail.com"
               className="text-xs text-zinc-600 transition-colors duration-300 hover:text-primary dark:text-zinc-400 dark:hover:text-primary
               "
             >
               franklinchang0129@gmail.com
-            </a>
+            </Link>
 
             {/* Social */}
             <ul className="flex items-center gap-3">
@@ -116,7 +117,7 @@ export default function Footer() {
 
                 return (
                   <li key={social.label}>
-                    <a
+                    <Link
                       href={social.href}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -127,21 +128,21 @@ export default function Footer() {
                       "
                     >
                       <Icon size={16} />
-                    </a>
+                    </Link>
                   </li>
                 );
               })}
 
               {/* Back to top */}
               <li>
-                <a
+                <Link
                   href="#"
                   aria-label="Back to top"
                   className=" ml-2 flex h-9 w-9 items-center justify-center rounded-full bg-primary text-white transition-all duration-300 hover:-translate-y-1 hover:scale-105
                   "
                 >
                   <FaArrowUp size={14} />
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

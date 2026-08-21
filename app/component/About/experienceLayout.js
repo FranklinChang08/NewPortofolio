@@ -158,7 +158,7 @@ export default function ExperienceLayout() {
                     <FadeIn>
                         <p className="w-full max-w-2xl font-montserrat text-slate-600 dark:text-gray-300">
                             These are some of the tools and technologies I use in my web
-                            development journey. While I'm still learning some of them, I've
+                            development journey. While I&apos;m still learning some of them, I&apos;ve
                             gained hands-on experience through various personal and academic
                             projects.
                         </p>

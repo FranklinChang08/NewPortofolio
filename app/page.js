@@ -1,8 +1,8 @@
 import React from "react";
 import { FaPhp } from "react-icons/fa6";
+import Image from "next/image";
 import {
   FaJs,
-  FaReact,
   FaNodeJs,
   FaPython,
   FaHtml5,
@@ -221,8 +221,8 @@ export default function Home() {
                   <span>
                     Whether you need a sleek portfolio, a business website, or a custom
                     web application — I deliver solutions that are fast, responsive,
-                    user-friendly, and easy to manage. Whether it's design, code, or
-                    both — I've got you covered from start to finish.
+                    user-friendly, and easy to manage. Whether it&apos;s design, code, or
+                    both — I&apos;ve got you covered from start to finish.
                   </span>
                 </li>
               </FadeIn>
@@ -314,7 +314,7 @@ export default function Home() {
             <FadeIn>
               <p className="w-full max-w-2xl font-montserrat text-gray-600 dark:text-gray-300">
                 These are some of the tools and technologies I use in my web
-                development journey. While I'm still learning some of them, I've
+                development journey. While I&apos;m still learning some of them, I&apos;ve
                 gained hands-on experience through various personal and academic
                 projects.
               </p>
@@ -474,9 +474,10 @@ export default function Home() {
             "
                   >
                     {project.img && (
-                      <img
+                      <Image
                         src={project.img}
                         alt={project.title}
+                        fill
                         className="
                   w-full rounded-t-xl
 

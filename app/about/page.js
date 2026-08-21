@@ -90,7 +90,7 @@ export default function About() {
           {/* Image */}
           <div className="relative w-full h-full">
             <FadeIn>
-              <img
+              <Image
                 src="/images/profile.jpg"
                 alt="Profile"
                 className="
@@ -131,21 +131,21 @@ export default function About() {
           <div className="col-span-2 mt-16 lg:mt-0 flex flex-col justify-center space-y-8">
             <FadeIn>
               <h3 className="text-3xl font-semibold text-gray-900 dark:text-white">
-                Hello, I'm a Software Developer
+                Hello, I&apos;m a Software Developer
               </h3>
             </FadeIn>
             <FadeIn>
               <div className="space-y-4 text-gray-600 dark:text-gray-300 leading-8">
                 <p>
-                  I’m a passionate Software Developer with a strong interest in
-                  building efficient, user-centered digital solutions. I’m more
+                  I&apos;m a passionate Software Developer with a strong interest in
+                  building efficient, user-centered digital solutions. I&apos;m more
                   focused on frontend development, creating engaging and meaningful
                   user experiences, while also capable of handling backend
                   development when needed.
                 </p>
 
                 <p>
-                  Currently, I’m still in the learning stage, continuously exploring
+                  Currently, I&apos;m still in the learning stage, continuously exploring
                   modern frameworks, tools, and best practices in web development.
                   For me, every project is an opportunity to grow, experiment, and
                   turn ideas into impactful products.
@@ -201,7 +201,7 @@ export default function About() {
             <FadeIn>
               <p className="w-full max-w-2xl font-montserrat text-gray-600 dark:text-gray-300">
                 These are some of the tools and technologies I use in my web
-                development journey. While I'm still learning some of them, I've
+                development journey. While I&apos;m still learning some of them, I&apos;ve
                 gained hands-on experience through various personal and academic
                 projects.
               </p>

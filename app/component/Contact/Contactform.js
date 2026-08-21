@@ -142,7 +142,7 @@ export default function ContactForm() {
                 <motion.div variants={fieldVariants}>
                     <div className="space-y-4">
                         <h2 className="text-2xl uppercase font-bold">Send Your Message</h2>
-                        <p className="text-gray-400">Have a question, an exciting project idea, or a potential collaboration in mind? We'd love to hear from you. Send us a message using the form below, and we'll get back to you as soon as possible. Let's build something amazing together.
+                        <p className="text-gray-400">Have a question, an exciting project idea, or a potential collaboration in mind? We&apos;d love to hear from you. Send us a message using the form below, and we&apos;ll get back to you as soon as possible. Let&apos;s build something amazing together.
                         </p>
                     </div>
                 </motion.div>
